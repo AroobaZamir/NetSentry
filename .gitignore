@@ -1,1 +1,37 @@
 
+# Data and models
+data/
+models/
+*.pcap
+*.joblib
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Google Colab and Jupyter
+.ipynb_checkpoints/
+.config/
+sample_data/
+drive/
+
+# Temporary and system files
+*.log
+*.tmp
+*.swp
+tmp/
+.DS_Store
+Thumbs.db
