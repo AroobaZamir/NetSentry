@@ -1,10 +1,6 @@
 # NetSentry
 Machine Learning-Based Network Intrusion Detection and Analysis System
 
-# NetSentry
-
-Machine Learning-Based Network Intrusion Detection and Analysis System
-
 ## Overview
 NetSentry is a machine learning project that analyses network flow records
 (one row summarizes one connection) and predicts whether each is normal
