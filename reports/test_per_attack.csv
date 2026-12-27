@@ -1,0 +1,11 @@
+attack_cat,rows,flagged_default,flagged_tuned
+Normal,37000,0.2623,0.1760
+Generic,18871,0.9999,0.9997
+Exploits,11132,0.9954,0.9905
+Fuzzers,6062,0.8987,0.7986
+DoS,4089,0.9993,0.9956
+Reconnaissance,3496,0.9994,0.9977
+Analysis,677,0.9838,0.9660
+Backdoor,583,1.0000,0.9983
+Shellcode,378,0.9921,0.9841
+Worms,44,1.0000,1.0000
